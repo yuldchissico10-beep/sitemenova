@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550" fill="none">
+  <defs>
+    <linearGradient id="ibg" x1="0" y1="0" x2="800" y2="550" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0B10"/>
+      <stop offset="100%" stop-color="#17121E"/>
+    </linearGradient>
+    <linearGradient id="iggrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF4D29"/>
+      <stop offset="50%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="550" fill="url(#ibg)"/>
+  <!-- Phone Frame -->
+  <g transform="translate(245,38)">
+    <rect width="310" height="474" rx="34" fill="#101118" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="2"/>
+    <!-- Profile Header -->
+    <circle cx="62" cy="76" r="28" stroke="url(#iggrad)" stroke-width="3" fill="#1B1D28"/>
+    <text x="50" y="82" fill="#FFFFFF" font-family="sans-serif" font-size="16" font-weight="800">AURA</text>
+    <text x="115" y="70" fill="#FFFFFF" font-family="sans-serif" font-size="15" font-weight="700">@studio.aura</text>
+    <text x="115" y="90" fill="#34D399" font-family="monospace" font-size="11">+85.4K seguidores • 6.2M alcance</text>
+    <!-- 3x2 Feed Grid -->
+    <rect x="24" y="130" width="82" height="104" rx="10" fill="#1F2130"/>
+    <rect x="114" y="130" width="82" height="104" rx="10" fill="url(#iggrad)" fill-opacity="0.85"/>
+    <rect x="204" y="130" width="82" height="104" rx="10" fill="#231B29"/>
+    <rect x="24" y="244" width="82" height="104" rx="10" fill="#FF4D29" fill-opacity="0.28" stroke="#FF4D29" stroke-opacity="0.5"/>
+    <rect x="114" y="244" width="82" height="104" rx="10" fill="#1A1D28"/>
+    <rect x="204" y="244" width="82" height="104" rx="10" fill="#1F2130"/>
+    <!-- Reel Play Badges -->
+    <polygon points="150,174 150,192 164,183" fill="#FFFFFF"/>
+    <polygon points="60,288 60,306 74,297" fill="#FFFFFF"/>
+    <!-- Engagement Pill -->
+    <rect x="24" y="374" width="262" height="62" rx="14" fill="#171923" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <text x="42" y="401" fill="#F5F5F7" font-family="sans-serif" font-size="13" font-weight="700">Taxa de Engajamento</text>
+    <text x="42" y="421" fill="#34D399" font-family="monospace" font-size="12">▲ +220% em vendas pelo Direct</text>
+  </g>
+</svg>

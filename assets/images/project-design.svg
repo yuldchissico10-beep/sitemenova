@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="550" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E0F14"/>
+      <stop offset="100%" stop-color="#17141C"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="72%" cy="25%" r="55%">
+      <stop offset="0%" stop-color="#FF4D29" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#FF4D29" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bottle" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22242E"/>
+      <stop offset="100%" stop-color="#0B0C10"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="550" fill="url(#bg)"/>
+  <rect width="800" height="550" fill="url(#glow)"/>
+  <!-- Grid lines -->
+  <path d="M0 110H800M0 220H800M0 330H800M0 440H800M160 0V550M320 0V550M480 0V550M640 0V550" stroke="#FFFFFF" stroke-opacity="0.04"/>
+  <!-- Brand Poster Card -->
+  <g transform="translate(80,75)">
+    <rect width="290" height="400" rx="18" fill="#12131A" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="28" y="54" fill="#FF4D29" font-family="sans-serif" font-size="13" font-weight="700" letter-spacing="3">BRAND SYSTEM 01</text>
+    <text x="28" y="135" fill="#F5F5F7" font-family="sans-serif" font-size="56" font-weight="800">KURO</text>
+    <text x="28" y="168" fill="#9CA3AF" font-family="sans-serif" font-size="15">SKINCARE &amp; BOTANICAL LAB</text>
+    <rect x="28" y="210" width="234" height="1" fill="#FFFFFF" fill-opacity="0.1"/>
+    <!-- Color Swatches -->
+    <rect x="28" y="240" width="52" height="52" rx="12" fill="#07070A" stroke="#FFFFFF" stroke-opacity="0.2"/>
+    <rect x="90" y="240" width="52" height="52" rx="12" fill="#FF4D29"/>
+    <rect x="152" y="240" width="52" height="52" rx="12" fill="#F3EFEA"/>
+    <rect x="214" y="240" width="48" height="52" rx="12" fill="#272935"/>
+    <text x="28" y="334" fill="#9CA3AF" font-family="monospace" font-size="12">Aa Bb Cc  •  Syne Bold</text>
+    <text x="28" y="360" fill="#6B7280" font-family="monospace" font-size="11">#07070A / #FF4D29 / #F3EFEA</text>
+  </g>
+  <!-- Luxury Packaging Box -->
+  <g transform="translate(420,95)">
+    <rect width="170" height="295" rx="20" fill="url(#bottle)" stroke="#FFFFFF" stroke-opacity="0.16"/>
+    <rect x="22" y="90" width="126" height="145" rx="8" fill="#F3EFEA"/>
+    <text x="40" y="140" fill="#07070A" font-family="sans-serif" font-size="24" font-weight="800">KURO</text>
+    <rect x="40" y="155" width="38" height="4" rx="2" fill="#FF4D29"/>
+    <text x="40" y="190" fill="#4B5563" font-family="monospace" font-size="10">SERUM NO. 04</text>
+    <text x="40" y="210" fill="#6B7280" font-family="monospace" font-size="10">30 ML / 1.0 OZ</text>
+  </g>
+  <!-- Business Card -->
+  <g transform="translate(510,335) rotate(-6)">
+    <rect width="220" height="130" rx="14" fill="#FF4D29"/>
+    <text x="24" y="46" fill="#FFFFFF" font-family="sans-serif" font-size="22" font-weight="800">KURO.</text>
+    <text x="24" y="96" fill="#FFFFFF" fill-opacity="0.85" font-family="monospace" font-size="11">ATELIER • TOKYO / SP</text>
+  </g>
+</svg>

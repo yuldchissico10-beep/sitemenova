@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 550" fill="none">
+  <defs>
+    <linearGradient id="vbg" x1="0" y1="0" x2="800" y2="550" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07070C"/>
+      <stop offset="100%" stop-color="#131124"/>
+    </linearGradient>
+    <radialGradient id="flare" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#FF4D29" stop-opacity="0.55"/>
+      <stop offset="45%" stop-color="#6366F1" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#07070C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="550" fill="url(#vbg)"/>
+  <rect width="800" height="550" fill="url(#flare)"/>
+  <!-- Anamorphic Lens Flare -->
+  <rect x="60" y="252" width="680" height="3" fill="#FF4D29" fill-opacity="0.45"/>
+  <ellipse cx="400" cy="253" rx="190" ry="26" fill="#FF4D29" fill-opacity="0.16"/>
+  <!-- 3D Motion Rings -->
+  <circle cx="400" cy="253" r="145" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5"/>
+  <circle cx="400" cy="253" r="110" stroke="#FF4D29" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="14 10"/>
+  <circle cx="400" cy="253" r="72" fill="#0B0C12" fill-opacity="0.85" stroke="#FFFFFF" stroke-opacity="0.25"/>
+  <!-- Play Icon -->
+  <polygon points="388,230 388,276 426,253" fill="#FF4D29"/>
+  <!-- Cinema Camera Frame Guides -->
+  <path d="M55 75V45H85M715 45H745V75M55 435V465H85M715 465H745V435" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="72" y="76" fill="#FFFFFF" fill-opacity="0.7" font-family="monospace" font-size="13">REC ● 4K 120FPS  •  ANAMORPHIC</text>
+  <text x="615" y="76" fill="#FF4D29" font-family="monospace" font-size="13">00:00:14:22</text>
+  <!-- Timeline Scrubber at Bottom -->
+  <g transform="translate(72,410)">
+    <rect width="656" height="34" rx="8" fill="#0E0F16" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <rect x="14" y="12" width="210" height="10" rx="4" fill="#FF4D29"/>
+    <rect x="232" y="12" width="160" height="10" rx="4" fill="#6366F1"/>
+    <rect x="400" y="12" width="242" height="10" rx="4" fill="#FFFFFF" fill-opacity="0.15"/>
+    <rect x="315" y="4" width="3" height="26" fill="#FFFFFF"/>
+  </g>
+</svg>
